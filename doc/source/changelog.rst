@@ -8,6 +8,8 @@ Pytch.
 vM.m.p (YYYY-MM-DD)
 -------------------
 
+* Improve keyboard accessibility and general usability of
+  ``ask_and_wait()``.
 
 
 v4.6.1 (2026-11-19)
