@@ -5,7 +5,7 @@ This page outlines what's changed as we've released new versions of
 Pytch.
 
 
-vM.m.p (YYYY-MM-DD)
+v4.6.2 (2026-11-29)
 -------------------
 
 * Improve keyboard accessibility and general usability of
