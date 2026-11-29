@@ -5,6 +5,13 @@ This page outlines what's changed as we've released new versions of
 Pytch.
 
 
+v4.6.2 (2026-11-29)
+-------------------
+
+* Improve keyboard accessibility and general usability of
+  ``ask_and_wait()``.
+
+
 v4.6.1 (2026-11-19)
 -------------------
 
