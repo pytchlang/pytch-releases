@@ -5,7 +5,7 @@ This page outlines what's changed as we've released new versions of
 Pytch.
 
 
-vM.m.p (YYYY-MM-DD)
+v4.6.3 (2026-12-01)
 -------------------
 
 * Update and extend developer documentation.
