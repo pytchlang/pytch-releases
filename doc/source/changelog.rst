@@ -9,7 +9,7 @@ vM.m.p (YYYY-MM-DD)
 -------------------
 
 * Update and extend developer documentation.
-* (Redesign and tidy up some internals.)
+* (Redesign and tidy up some internals; fix minor bug.)
 
 
 v4.6.2 (2026-11-29)
