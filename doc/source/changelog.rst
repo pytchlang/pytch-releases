@@ -8,6 +8,7 @@ Pytch.
 vM.m.p (YYYY-MM-DD)
 -------------------
 
+* Update and extend developer documentation.
 
 
 v4.6.2 (2026-11-29)
