@@ -8,6 +8,7 @@ Pytch.
 vM.m.p (YYYY-MM-DD)
 -------------------
 
+* Improve layout in narrow windows.
 
 
 v4.6.3 (2026-12-01)
