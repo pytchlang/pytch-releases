@@ -10,6 +10,7 @@ vM.m.p (YYYY-MM-DD)
 
 * Improve layout in narrow windows.
 * Improve screen-reader behaviour.
+* Fix mouse interaction bug by preventing selection within stage.
 
 
 v4.6.3 (2026-12-01)
