@@ -9,6 +9,7 @@ vM.m.p (YYYY-MM-DD)
 -------------------
 
 * Improve layout in narrow windows.
+* Improve screen-reader behaviour.
 
 
 v4.6.3 (2026-12-01)
