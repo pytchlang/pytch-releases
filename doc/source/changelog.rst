@@ -12,6 +12,7 @@ vM.m.p (YYYY-MM-DD)
 * Improve keyboard accessibility and screen-reader behaviour,
   especially on front page.
 * Fix mouse interaction bug by preventing selection within stage.
+* Improve error handling when creating projects based on tutorials.
 * (Redesign and tidy up some internals.)
 
 
