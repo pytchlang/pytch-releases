@@ -9,7 +9,8 @@ vM.m.p (YYYY-MM-DD)
 -------------------
 
 * Improve layout in narrow windows.
-* Improve screen-reader behaviour.
+* Improve keyboard accessibility and screen-reader behaviour,
+  especially on front page.
 * Fix mouse interaction bug by preventing selection within stage.
 
 
