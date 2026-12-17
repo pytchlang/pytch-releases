@@ -12,6 +12,7 @@ vM.m.p (YYYY-MM-DD)
 * Improve keyboard accessibility and screen-reader behaviour,
   especially on front page.
 * Fix mouse interaction bug by preventing selection within stage.
+* (Redesign and tidy up some internals.)
 
 
 v4.6.3 (2026-12-01)
