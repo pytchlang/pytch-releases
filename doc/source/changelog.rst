@@ -8,6 +8,7 @@ Pytch.
 vM.m.p (YYYY-MM-DD)
 -------------------
 
+* Add mechanism to mark external links as temporarily unavailable.
 
 
 v4.6.4 (2026-12-17)
