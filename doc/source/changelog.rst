@@ -5,6 +5,18 @@ This page outlines what's changed as we've released new versions of
 Pytch.
 
 
+v4.6.4 (2026-12-17)
+-------------------
+
+* Improve layout in narrow windows.
+* Improve keyboard accessibility and screen-reader behaviour,
+  especially on front page and by marking content with language where
+  needed.
+* Fix mouse interaction bug by preventing selection within stage.
+* Improve error handling when creating projects based on tutorials.
+* (Redesign and tidy up some internals.)
+
+
 v4.6.3 (2026-12-01)
 -------------------
 
