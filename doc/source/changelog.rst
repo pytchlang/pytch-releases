@@ -5,6 +5,12 @@ This page outlines what's changed as we've released new versions of
 Pytch.
 
 
+v4.6.5 (2026-12-18)
+-------------------
+
+* Add mechanism to mark external links as temporarily unavailable.
+
+
 v4.6.4 (2026-12-17)
 -------------------
 
